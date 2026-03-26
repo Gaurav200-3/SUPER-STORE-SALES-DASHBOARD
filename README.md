@@ -129,8 +129,13 @@ Tech products contribute selectively
 # Key Insights Summary
 
 Strong year-end sales & profit growth
+
 Consumer segment dominates
+
 Standard shipping is most used
+
 Office Supplies & Binders lead sales
+
 Sales are well distributed across regions
+
 Healthy profit margin (~18%)
